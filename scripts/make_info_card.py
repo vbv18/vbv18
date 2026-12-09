@@ -5,7 +5,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "info-card.svg")
 STATIC = bool(os.environ.get("STATIC"))
 
-W, H = 480, 376
+W, H = 480, 448
 PAD = 20
 TITLEBAR_H = 30
 KEY_X = PAD
@@ -26,19 +26,22 @@ ROWS = [
     ("host",),
 
     ("kv", "Now", "B.Tech ECE @ LNMIIT Jaipur"),
-    ("kv", "Focus", "AI Agents, Full-Stack & Backend"),
-    ("kv", "CGPA", "7.75"),
+    ("kv", "Focus", "Agentic AI, LLM Apps & Backend"),
+    ("kv", "CGPA", "7.82"),
     ("gap",),
 
     ("sec", "Stack"),
+    ("kv", "AI / LLM", "LangGraph, RAG, Gemini, Groq, Prompting"),
     ("kv", "Frontend", "React, Next.js, TypeScript, Tailwind"),
     ("kv", "Backend", "Node.js, Express, REST APIs"),
-    ("kv", "Database", "PostgreSQL, MongoDB, Supabase"),
-    ("kv", "AI / LLM", "Gemini API, Prompt Engineering"),
-    ("kv", "Tools", "Prisma, Clerk, Git, Arcjet, Zod"),
+    ("kv", "Database", "PostgreSQL, MongoDB, Supabase, Redis, Qdrant"),
+    ("kv", "Cloud", "AWS (ECS, S3, CloudFront), Docker, CI/CD"),
+    ("kv", "Tools", "Prisma, Clerk, Firebase, Razorpay, Arcjet, Zod"),
     ("gap",),
 
     ("sec", "Highlights"),
+    ("bul", "Choreograph AI - 8-agent LangGraph app on AWS"),
+    ("bul", "Finalist - Odoo Hackathon 2026"),
     ("bul", "AIR 2217 in GATE 2026 (EC)"),
     ("bul", "Top 12 - ChipIN Design Hackathon 2025"),
     ("bul", "BEL Internship - ASTERIX CAT048 Radar"),
