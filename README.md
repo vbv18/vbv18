@@ -21,11 +21,13 @@
 
 <h3><code>vbv18@github ~ $ ./links.sh</code></h3>
 
-<p><b>AI Fullstack Developer</b></p>
+<p><b>AI Engineer</b> &middot; building agentic, full-stack AI products</p>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-vbv18.vercel.app)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vbvgarg)
+
+[![Choreograph AI](https://img.shields.io/badge/Choreograph_AI-Major_Project-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vbv18/choreograph-ai)
 
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/vbv.garg)
 
